@@ -1,0 +1,7 @@
+~$*
+__pycache__/
+*.pyc
+.venv/
+.env
+/generated/
+МИФИ ИВТ БД. Регламент выполнения ЛР.pdf
